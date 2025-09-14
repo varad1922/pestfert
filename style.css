@@ -1,0 +1,25 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7fdee;
+}
+.container-section {
+    background-color: #fff;
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+.buy-button {
+    background-color: #16a34a;
+    color: #fff;
+    padding: 1.5rem 3rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 9999px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+.buy-button:hover {
+    transform: translateY(-5px);
+    background-color: #15803d;
+}
